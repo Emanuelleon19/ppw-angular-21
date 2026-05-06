@@ -2,58 +2,50 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.9.
 
-## Development server
+ 
 
-To start a local development server, run:
+## Descripción
+Proyecto de prácticas del curso de Programación y Plataformas Web usando Angular 21. El proyecto `ppw-angular-21` se construye de forma incremental, agregando funcionalidad en cada módulo.
 
-```bash
-ng serve
-```
+## Prácticas Realizadas
+- Práctica 01: Instalación y Configuración
+- Práctica 02: Fundamentos de Angular
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+# Configuracion de Angular
+- Creación del proyecto con Angular CLI
+- Estructura inicial del proyecto
+- Ejecución en entorno local
 
-## Code scaffolding
+## Evidencias
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## ng version en el terminal:
 
-```bash
-ng generate component component-name
-```
+![ng version](evidencias/assets/01-ng-version.png)
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## proceso de creacion del proyecto con Angular CLI
 
-```bash
-ng generate --help
-```
+![ng new](evidencias/assets/01-ng-new.png)
 
-## Building
+## pagina de bienvenida de Angular antes de modificar
 
-To build the project run:
+![Angular sin modificar](evidencias/assets/01-app-inicio.png)
 
-```bash
-ng build
-```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## HomePage funcionando en localhost:4200
 
-## Running unit tests
+![home pague](evidencias/assets/01-home-page.png)
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+# Fundamentos de Angular 
 
-```bash
-ng test
-```
+- Creación de la feature `profile`
+- Uso de signals para manejo de estado
+- Uso de `computed`
+- Renderizado con `@if`, `@for`, `@switch`
+- Navegación entre páginas (`home` → `profile`)
 
-## Running end-to-end tests
+### 1. Nueva ruta - Juan:
+![Datos de Juan](evidencias/assets/02-profile-page.png)
 
-For end-to-end (e2e) testing, run:
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### 2. Actualización de datos - Ana:
+![Datos de Ana](evidencias/assets/02-profile-page2.png)
